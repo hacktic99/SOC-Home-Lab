@@ -1,0 +1,7 @@
+<!-- Configuration fragment: copy the syscheck child into the existing
+     <ossec_config> element in the Windows Wazuh agent ossec.conf. -->
+<ossec_config>
+  <syscheck>
+    <directories check_all="yes" realtime="yes">C:\SOC-Lab-Watch</directories>
+  </syscheck>
+</ossec_config>

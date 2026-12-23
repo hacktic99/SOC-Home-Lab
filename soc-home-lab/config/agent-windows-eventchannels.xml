@@ -1,0 +1,12 @@
+<!-- Configuration fragment: copy the localfile child into the existing
+     <ossec_config> element in the Windows Wazuh agent ossec.conf. -->
+<ossec_config>
+  <localfile>
+    <location>Microsoft-Windows-Sysmon/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+  <localfile>
+    <location>Microsoft-Windows-PowerShell/Operational</location>
+    <log_format>eventchannel</log_format>
+  </localfile>
+</ossec_config>
